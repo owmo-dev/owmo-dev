@@ -1,4 +1,4 @@
-👋 I'm Owen Moore (aka OWMO), an artist & creative developer based in North Vancouver, Canada. I create algorithmic fine art, synthesized soundscapes, maker projects, and interactive web experiences.
+👋 I'm Owen Moore (aka OWMO), an artist & creative technologist based in North Vancouver, Canada. I create algorithmic fine art, synthesized soundscapes, maker projects, and interactive web experiences.
 
 -   🌎 &nbsp; North Vancouver, BC 🇨🇦
 -   💻 &nbsp; TypeScript, WebGL, GLSL, React, C#, Python
